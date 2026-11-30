@@ -1,14 +1,14 @@
 [
  {
   "date": "2026-11-30",
-  "creneau": "Soir",
-  "agent": "Claude (chat)",
+  "creneau": "Matin",
+  "agent": "Agent Matin",
   "sujet": "5 erreurs qui font exploser ton budget courses",
   "format": "Liste d'erreurs",
   "nb_slides": 8,
   "photos": "non",
-  "statut": "Prêt (pas encore publié)",
-  "media_id": "",
+  "statut": "Publié",
+  "media_id": "17867521389695042",
   "legende": "Tu fais au moins 3 de ces erreurs, sois honnête 👇\nLaquelle tu fais le plus ? Dis-le en commentaire 💬\n📌 Enregistre pour tes prochaines courses\nPanier Malin te prépare des recettes selon ton budget + ta liste de courses, et te montre tes dépenses inutiles → lien en bio\n#courses #budget #economiser #astucesbudget #antigaspi #recettesfaciles #listedecourses #PanierMalinListe",
   "dossier": "posts/2026-11-30-c1"
  },

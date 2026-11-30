@@ -1,0 +1,5 @@
+[
+ {"agent":"Agent Matin","heure":"8h41","role":"Format court (3–5 slides) : astuce anti-gaspi ou question qui fait commenter","statut":"En attente du dépôt GitHub"},
+ {"agent":"Agent Midi","heure":"12h41","role":"Format moyen (6–7 slides) : recette ou liste pratique à enregistrer","statut":"En attente du dépôt GitHub"},
+ {"agent":"Agent Soir","heure":"19h11","role":"Format long (8–10 slides) : plan de la semaine, erreurs, avant/après. Analyse aussi les stats et ajuste les formats","statut":"En attente du dépôt GitHub"}
+]

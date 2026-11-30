@@ -1,0 +1,6 @@
+{"theme":"creme","slides":[
+ {"kind":"cover","photo":"fraises","title":"Tu jettes 1 barquette de fraises sur 2 ?","sub":"2 réflexes pour qu'elles tiennent toute la semaine 🍓"},
+ {"kind":"number","n":"1","title":"Ne les lave qu'au dernier moment","text":"L'humidité les fait moisir beaucoup plus vite. Lave juste ce que tu manges."},
+ {"kind":"number","n":"2","title":"Sors-les de la barquette","text":"Étale-les sur du papier absorbant dans une boîte : elles respirent, elles tiennent."},
+ {"kind":"cta","title":"Les plus abîmées ? Dessert ce soir 🍨","text":"Panier Malin te dit quoi cuisiner avant que ça périme, avec ce que tu as déjà.","button":"Lien en bio · paniermalin.site"}
+]}

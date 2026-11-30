@@ -29,8 +29,19 @@ Indicateur principal : **enregistrements + partages par post**, puis portée et 
 | Quiz / question | #PanierMalinQuiz | 3–4 | « Tu ferais quoi avec ces 5 restes ? » → réponse en dernière slide |
 | Gros chiffre | #PanierMalinChiffre | 3–5 | un calcul simple et vérifiable (kind `big`) |
 | Checklist à enregistrer | #PanierMalinChecklist | 4–6 | « À vérifier dans ton frigo avant de faire les courses » |
+| Reel téléphone | #PanierMalinReel | 20–30 s | vidéo « téléphone 3D » qui montre l'appli (voir section Reels) |
 
 Une fois qu'un format gagne nettement (≥ 2× la moyenne sur au moins 3 posts), lui donner 1 créneau sur 3 chaque jour, et continuer à tester les autres sur les 2 autres créneaux.
+
+## Reels (vidéo) — 1 par jour, créneau Midi
+Demandé par le propriétaire le 30/11 : faire aussi des vidéos, dans le style d'un Reel déjà viral (appli « Trim ») adapté à notre niche.
+Le style : fond crème, phrase courte en haut qui apparaît mot par mot (un mot ou groupe surligné en jaune), un téléphone incliné en 3D au centre qui montre l'appli Panier Malin, des cartes qui « sortent » de l'écran (notifications, étiquettes de scan, recettes, total du ticket), une scène toutes les 2 à 3 s, 20 à 30 s au total.
+Structure qui a marché : 1) hook qui interpelle (« Arrête de jeter TES COURSES, ») 2) le problème en 2 phrases 3) la solution montrée écran par écran (scan du frigo → alerte avant la date → recette avec les restes → réglage activé → ticket de caisse) 4) « C'est tout. » 5) « Panier Malin. » 6) « Commente MALIN » + « le lien est en bio ».
+- Moteur : `python3 insta/reel.py spec.json insta/reels/AAAA-MM-JJ-sujet contact` (planche contact à regarder avec Read) puis sans `contact` → `reel.mp4` + `cover.jpg`. Écrans : frigo, lock, notifs, scan, recettes, reglages, ticket, accueil, logo, cta (contenu des écrans modifiable en haut de reel.py : FRIGO, NOTIFS, TICKET, REGL). Exemple : `specs/reel_2026-11-30_frigo.json`.
+- Chaque Reel garde la même mécanique mais change d'angle : budget (ticket), anti-gaspi (frigo), « plus besoin de réfléchir à quoi manger » (recettes), liste de courses, etc. Ne jamais refaire un angle déjà dans le journal ; adapter les textes des écrans au sujet.
+- Une ligne par phrase, ≤ 24 caractères à 72 px (≤ 12 à 128 px) ; vérifier sur la planche contact qu'aucun texte ne déborde.
+- Publication : action Windsor `create_video_post` avec `video_url` = https://raw.githubusercontent.com/martindenoel2009-cmyk/gratte-et-pargne-/insta/insta/<dossier>/reel.mp4, `cover_url` = …/cover.jpg, `share_to_feed` true.
+- Journal : `format` « Reel téléphone », `nb_slides` = nombre de scènes, `type` « reel ». Les agents Matin et Soir ne publient jamais une ligne « Reel téléphone ».
 
 ## Outils
 - `gen.py spec.json dossier` : génère les slides 1080×1350 JPEG (voir les `kind` en haut du fichier ; exemples dans `specs/`).

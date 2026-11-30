@@ -1,0 +1,14 @@
+{"cover": 0, "scenes": [
+ {"lines": [["Arrête de jeter", 72], ["TES COURSES,", 128]], "hl": "TES COURSES,", "screen": "frigo", "dur": 2.4},
+ {"lines": [["Jeter, c'est payer", 72], ["deux fois.", 72]], "hl": "deux fois.", "screen": "frigo", "dur": 2.2},
+ {"lines": [["Le problème : tu oublies", 64], ["ce qu'il reste au frigo", 64]], "screen": "lock", "dur": 2.3},
+ {"lines": [["et personne", 72], ["ne te prévient.", 72]], "screen": "lock", "dur": 1.9},
+ {"lines": [["Alors scanne", 72], ["ton frigo.", 72]], "hl": "ton frigo.", "screen": "scan", "dur": 2.6},
+ {"lines": [["Une alerte arrive", 72], ["avant la date,", 72]], "screen": "notifs", "dur": 2.8},
+ {"lines": [["avec une recette", 72], ["pour finir tes restes.", 72]], "screen": "recettes", "dur": 2.6},
+ {"tag": "RÉGLAGES", "lines": [["Active", 72], ["les alertes.", 72]], "screen": "reglages", "dur": 2.4},
+ {"lines": [["Et ton ticket de caisse", 64], ["montre l'inutile.", 72]], "hl": "montre l'inutile.", "screen": "ticket", "dur": 2.8},
+ {"lines": [["C'est tout.", 72]], "screen": "accueil", "dur": 1.6},
+ {"lines": [["Panier Malin.", 110], ["Ton frigo, ton budget.", 44]], "screen": "logo", "dur": 2.0},
+ {"lines": [["Commente", 72], ["MALIN", 150], ["le lien est en bio", 44]], "hl": "MALIN", "screen": "cta", "dur": 2.6}
+]}

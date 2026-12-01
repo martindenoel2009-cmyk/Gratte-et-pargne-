@@ -1,55 +1,55 @@
 [
- {
-  "date": "2026-11-30",
-  "creneau": "Matin",
-  "agent": "Agent Matin",
-  "sujet": "5 erreurs qui font exploser ton budget courses",
-  "format": "Liste d'erreurs",
-  "nb_slides": 8,
-  "photos": "non",
-  "statut": "Publié",
-  "media_id": "17867521389695042",
-  "legende": "Tu fais au moins 3 de ces erreurs, sois honnête 👇\nLaquelle tu fais le plus ? Dis-le en commentaire 💬\n📌 Enregistre pour tes prochaines courses\nPanier Malin te prépare des recettes selon ton budget + ta liste de courses, et te montre tes dépenses inutiles → lien en bio\n#courses #budget #economiser #astucesbudget #antigaspi #recettesfaciles #listedecourses #PanierMalinListe",
-  "dossier": "posts/2026-11-30-c1"
- },
- {
-  "date": "2026-11-30",
-  "creneau": "Soir",
-  "agent": "Claude (chat)",
-  "sujet": "7 dîners pour 4 à moins de 50 €",
-  "format": "Ticket de caisse",
-  "nb_slides": 9,
-  "photos": "non",
-  "statut": "Prêt (pas encore publié)",
-  "media_id": "",
-  "legende": "43,60 € pour nourrir 4 personnes pendant 7 soirs 🧾\nTu ferais lequel en premier ? 👇\n📌 Enregistre pour ta prochaine liste de courses\nPanier Malin te crée ce genre de plan selon TON budget, avec la liste de courses prête → lien en bio\n#budgetcourses #menudelasemaine #recettespascheres #antigaspi #economiser #batchcooking #PanierMalinTicket",
-  "dossier": "posts/2026-11-30-c2"
- },
- {
-  "date": "2026-11-30",
-  "creneau": "Soir",
-  "agent": "Claude (chat)",
-  "sujet": "Tu jettes 1 barquette de fraises sur 2 ?",
-  "format": "Astuces + photo",
-  "nb_slides": 4,
-  "photos": "oui",
-  "statut": "Prêt (pas encore publié)",
-  "media_id": "",
-  "legende": "Tes fraises moisissent avant la fin de la semaine ? 🍓\nTu connaissais l'astuce n°2 ? 👇\n📌 Enregistre pour tes prochaines courses\nPanier Malin te dit quoi cuisiner avant que ça périme, avec ce que tu as déjà → lien en bio\n#antigaspi #astucecuisine #fraises #economiser #courses #astucesmaison #PanierMalinAstuce",
-  "dossier": "posts/2026-11-30-c3"
- },
- {
-  "date": "2026-11-30",
-  "creneau": "Midi",
-  "agent": "Claude (chat)",
-  "sujet": "Arrête de jeter tes courses : scan du frigo + alertes",
-  "format": "Reel téléphone",
-  "type": "reel",
-  "nb_slides": 12,
-  "photos": "non",
-  "statut": "Prêt (pas encore publié)",
-  "media_id": "",
-  "legende": "Tu jettes encore des courses sans t'en rendre compte ? 🗑️\nC'est quoi le dernier truc que t'as jeté du frigo ? Commente MALIN 👇\n📌 Enregistre pour t'en souvenir avant tes prochaines courses\nPanier Malin scanne ton frigo, te prévient avant la date et te dit quoi cuisiner avec → lien en bio\n#antigaspi #courses #budget #economiser #frigo #astucecuisine #PanierMalinReel",
-  "dossier": "reels/2026-11-30-frigo"
- }
+  {
+    "date": "2026-11-30",
+    "creneau": "Matin",
+    "agent": "Agent Matin",
+    "sujet": "5 erreurs qui font exploser ton budget courses",
+    "format": "Liste d'erreurs",
+    "nb_slides": 8,
+    "photos": "non",
+    "statut": "Publié",
+    "media_id": "17867521389695042",
+    "legende": "Tu fais au moins 3 de ces erreurs, sois honnête 👇\nLaquelle tu fais le plus ? Dis-le en commentaire 💬\n📌 Enregistre pour tes prochaines courses\nPanier Malin te prépare des recettes selon ton budget + ta liste de courses, et te montre tes dépenses inutiles → lien en bio\n#courses #budget #economiser #astucesbudget #antigaspi #recettesfaciles #listedecourses #PanierMalinListe",
+    "dossier": "posts/2026-11-30-c1"
+  },
+  {
+    "date": "2026-12-01",
+    "creneau": "Matin",
+    "agent": "Agent Matin",
+    "sujet": "7 dîners pour 4 à moins de 50 €",
+    "format": "Ticket de caisse",
+    "nb_slides": 9,
+    "photos": "non",
+    "statut": "Publié",
+    "media_id": "17906068563611911",
+    "legende": "43,60 € pour nourrir 4 personnes pendant 7 soirs 🧾\nTu ferais lequel en premier ? 👇\n📌 Enregistre pour ta prochaine liste de courses\nPanier Malin te crée ce genre de plan selon TON budget, avec la liste de courses prête → lien en bio\n#budgetcourses #menudelasemaine #recettespascheres #antigaspi #economiser #batchcooking #PanierMalinTicket",
+    "dossier": "posts/2026-11-30-c2"
+  },
+  {
+    "date": "2026-11-30",
+    "creneau": "Soir",
+    "agent": "Claude (chat)",
+    "sujet": "Tu jettes 1 barquette de fraises sur 2 ?",
+    "format": "Astuces + photo",
+    "nb_slides": 4,
+    "photos": "oui",
+    "statut": "Prêt (pas encore publié)",
+    "media_id": "",
+    "legende": "Tes fraises moisissent avant la fin de la semaine ? 🍓\nTu connaissais l'astuce n°2 ? 👇\n📌 Enregistre pour tes prochaines courses\nPanier Malin te dit quoi cuisiner avant que ça périme, avec ce que tu as déjà → lien en bio\n#antigaspi #astucecuisine #fraises #economiser #courses #astucesmaison #PanierMalinAstuce",
+    "dossier": "posts/2026-11-30-c3"
+  },
+  {
+    "date": "2026-11-30",
+    "creneau": "Midi",
+    "agent": "Claude (chat)",
+    "sujet": "Arrête de jeter tes courses : scan du frigo + alertes",
+    "format": "Reel téléphone",
+    "type": "reel",
+    "nb_slides": 12,
+    "photos": "non",
+    "statut": "Prêt (pas encore publié)",
+    "media_id": "",
+    "legende": "Tu jettes encore des courses sans t'en rendre compte ? 🗑️\nC'est quoi le dernier truc que t'as jeté du frigo ? Commente MALIN 👇\n📌 Enregistre pour t'en souvenir avant tes prochaines courses\nPanier Malin scanne ton frigo, te prévient avant la date et te dit quoi cuisiner avec → lien en bio\n#antigaspi #courses #budget #economiser #frigo #astucecuisine #PanierMalinReel",
+    "dossier": "reels/2026-11-30-frigo"
+  }
 ]

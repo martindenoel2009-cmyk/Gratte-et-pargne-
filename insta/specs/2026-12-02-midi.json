@@ -1,0 +1,9 @@
+{"theme":"creme","slides":[
+ {"kind":"cover","title":"Un dîner pour 4 à moins de 5 €","highlight":"moins de 5 €","sub":"Dahl de lentilles corail, prêt en 25 min. Enregistre-le 📌"},
+ {"kind":"ticket","day":"LA LISTE","title":"Dahl de lentilles corail","lines":[["Lentilles corail 400 g","1,60 €"],["Lait de coco 40 cl","1,20 €"],["Tomates concassées","0,80 €"],["Riz 300 g","0,60 €"],["1 oignon","0,20 €"],["2 gousses d'ail","0,15 €"],["Curry + cumin","0,20 €"]],"total":"4,75 €"},
+ {"kind":"number","n":"1","title":"Fais revenir","text":"L'oignon et l'ail émincés, 3 min dans un filet d'huile avec 1 c. à c. de curry et 1 de cumin."},
+ {"kind":"number","n":"2","title":"Verse tout d'un coup","text":"Les lentilles rincées, les tomates, le lait de coco et 50 cl d'eau. Pas besoin de trempage."},
+ {"kind":"number","n":"3","title":"Laisse mijoter 20 min","text":"En remuant de temps en temps. Pendant ce temps, le riz cuit à côté. Sel, poivre, c'est prêt."},
+ {"kind":"big","value":"1,19 €","label":"la part, riz compris","text":"Prix indicatifs. Le dahl se congèle très bien : fais-en double, c'est un dîner d'avance."},
+ {"kind":"cta","title":"Tu le testes cette semaine ? 👇","text":"Envoie-le à la personne qui fait les courses chez toi. Panier Malin te trouve des recettes selon ton budget, liste de courses prête.","button":"Lien en bio · paniermalin.site"}
+]}

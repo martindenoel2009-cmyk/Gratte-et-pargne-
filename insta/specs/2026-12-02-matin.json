@@ -1,0 +1,6 @@
+{"theme":"creme","slides":[
+ {"kind":"cover","photo":"petits-pois","title":"5 restes au frigo. Tu cuisines quoi ?","sub":"Réponds avant de swiper 👀"},
+ {"kind":"list","tag":"Le quiz du jour","title":"Il te reste :","items":["Un fond de petits pois","3 œufs","Un demi-oignon","Un reste de fromage râpé","2 pommes de terre cuites"]},
+ {"kind":"text","tag":"Notre réponse","title":"Tortilla au four 🍳","text":"Pommes de terre en dés + oignon revenu + petits pois. On verse les œufs battus, on parsème le fromage. 20 min à 180 °C. Plus aucun reste."},
+ {"kind":"cta","title":"Et toi, t'aurais fait quoi ? 👇","text":"Dis-le en commentaire. Panier Malin te propose une recette avec ce qui traîne déjà dans ton frigo.","button":"Lien en bio · paniermalin.site"}
+]}

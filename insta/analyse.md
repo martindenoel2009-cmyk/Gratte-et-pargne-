@@ -1,37 +1,41 @@
-# Analyse Instagram — 01/12/2026 (Agent Soir)
+# Analyse Instagram — 02/12/2026 (Agent Soir)
 
-**Abonnés : 46** · Période : 28 derniers jours (3 publications mesurées)
+**Abonnés : 46** (stable depuis le 01/12) · Période : 28 derniers jours (7 publications mesurées, dont 1 Reel sans légende absent du journal)
 
 ## Format gagnant
-Aucun pour l'instant. La règle (≥ 2× la moyenne sur 3 posts ou plus) ne peut pas s'appliquer : chaque format n'a que **1 post**.
+**Aucun.** La règle (≥ 2× la moyenne sur 3 posts ou plus) ne s'applique pas : aucun format n'a plus de **1 post**, et la moyenne d'enregistrements + partages est de **0** sur tout le compte.
 
 ## Résultats par format
 | Format | Hashtag | Posts | Moy. enreg. + partages | Portée moy. | Abonnés gagnés |
 |---|---|---|---|---|---|
+| Reel sans légende (hors journal) | – | 1 | 0 | **65** | n/d |
+| Reel téléphone | #PanierMalinReel | 1 | 0 | 3 | n/d |
 | Liste d'erreurs | #PanierMalinListe | 1 | 0 | 2 | 0 |
 | Ticket de caisse | #PanierMalinTicket | 1 | 0 | 2 | 0 |
-| Reel téléphone | #PanierMalinReel | 1 | 0 | 2 | n/d |
-| Astuces + photo | #PanierMalinAstuce | 0 (publié ce soir) | – | – | – |
+| Astuces + photo | #PanierMalinAstuce | 1 | 0 | 1 | 0 |
+| Recette express | #PanierMalinRecette | 1 | 0 | 1 | 0 |
+| Quiz / question | #PanierMalinQuiz | 1 | 0 | 1 | 0 |
+| Avant / après | #PanierMalinAvantApres | 0 (publié ce soir) | – | – | – |
 
 ## Résultats par longueur
 | Longueur | Posts | Moy. enreg. + partages | Portée moy. | Abonnés gagnés |
 |---|---|---|---|---|
+| Reel (vidéo) | 2 | 0 | 34 | n/d |
 | Long (8–10) | 2 | 0 | 2 | 0 |
-| Reel | 1 | 0 | 2 | n/d |
-| Moyen / court | 0 | – | – | – |
+| Moyen (6–7) | 1 | 0 | 1 | 0 |
+| Court (3–5) | 2 | 0 | 1 | 0 |
 
-**Format en tête : aucun** — égalité parfaite (portée 2, 0 enregistrement, 0 partage partout). Moins de 2 posts par format : **aucune conclusion possible**. Les posts du 01/12 n'ont que quelques heures, les chiffres vont encore bouger.
+**Format en tête : aucun sur l'indicateur principal** (0 enregistrement, 0 partage partout). Sur la portée seule, la **vidéo** est devant : le Reel sans légende du 01/12 a touché 65 comptes, soit environ 6× la portée moyenne du compte (10,7) et 30 à 60× celle des carrousels (1 à 2). Avec 1 post par format, **aucune conclusion fiable** : c'est un signal, pas une preuve.
 
 ## Constat
-La portée (2 comptes par post) montre que le problème n'est pas encore le format mais la **diffusion** : les posts ne sortent pas des abonnés. Priorité : hooks plus forts en slide 1 et sujets qui donnent envie d'**envoyer** le post à quelqu'un.
+- Les carrousels ne sortent pas du cercle des abonnés (portée 1–2) : le problème reste la **diffusion**, pas encore le format.
+- Les Reels sont le seul contenu qui atteint des non-abonnés. Le Reel sans légende (non identifié dans journal.json) mérite d'être retrouvé pour comprendre ce qui l'a poussé.
+- Tous les posts du 02/12 ont moins de 24 h : chiffres encore provisoires.
 
-## Recommandations pour demain (02/12)
-- **Garder** tous les formats en rotation : rien à abandonner avec 1 post chacun.
-- **Tester en priorité** les formats jamais publiés : Avant / après, Recette express, Quiz, Gros chiffre, Checklist (objectif : 2 posts par format d'ici 3–4 jours).
-- **Varier la longueur** : on n'a publié que du long — faire au moins 1 court (3–5) et 1 moyen (6–7) demain.
-- **Sujets / hooks à tester** :
-  - Avant / après : « Mon caddie à 120 € vs mon caddie malin » (prix indicatifs, calcul vérifié).
-  - Quiz : « Tu ferais quoi avec ces 5 restes ? » → réponse en dernière slide (pousse les commentaires).
-  - Gros chiffre : « 1 baguette jetée par jour = X € par an » (calcul simple, vérifiable).
-  - Checklist : « À vérifier dans ton frigo avant de partir faire les courses ».
-- **Légendes** : 1re ligne avec un chiffre ou une question directe, CTA « envoie-le à la personne qui fait les courses chez toi » pour pousser les partages.
+## Recommandations pour demain (03/12)
+- **Garder** tous les formats : rien à abandonner avec 1 post chacun. Objectif : un 2e post par format pour pouvoir comparer.
+- **Prioriser la vidéo** : continuer le Reel quotidien (créneau Midi) et soigner la couverture + les 2 premières secondes ; c'est là que la portée existe.
+- **Tester les formats jamais publiés** : Gros chiffre (court, kind `big`) et Checklist à enregistrer (moyen) sur les créneaux Matin/Soir.
+- **Hooks à tester en slide 1** : un montant précis en premier mot (« 25,90 € de moins… »), le « tu » qui interpelle (« Tu jettes 1 € sur 5 ? »), une promesse de liste (« Enregistre avant tes courses »).
+- **Sujets à tester** : « À vérifier dans ton frigo avant de partir faire les courses » (Checklist) ; « 1 baguette jetée par jour = X € par an » (Gros chiffre, calcul vérifié) ; 2e Liste d'erreurs centrée sur le **drive / courses en ligne**.
+- **Légendes** : garder le CTA « envoie-le à la personne qui fait les courses chez toi » (pousse les partages) et une question à réponse courte (un chiffre, un mot) pour faciliter les commentaires.

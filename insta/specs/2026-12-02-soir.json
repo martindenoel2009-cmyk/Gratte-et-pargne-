@@ -1,0 +1,127 @@
+{
+ "theme": "creme",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "25,90 € de moins par semaine, juste en changeant 6 produits",
+   "highlight": "25,90 €",
+   "sub": "Mon caddie avant / après, ligne par ligne. Enregistre-le 📌"
+  },
+  {
+   "kind": "ticket",
+   "day": "AVANT",
+   "emoji": "😬",
+   "title": "Le caddie « pilote auto »",
+   "lines": [
+    [
+     "Plats préparés x4",
+     "14,00 €"
+    ],
+    [
+     "Sodas 6 x 1,5 L",
+     "7,20 €"
+    ],
+    [
+     "Yaourts aromat. x16",
+     "5,60 €"
+    ],
+    [
+     "Salade sachet x3",
+     "5,10 €"
+    ],
+    [
+     "Céréales choco",
+     "3,90 €"
+    ],
+    [
+     "Gâteaux apéro x3",
+     "6,30 €"
+    ]
+   ],
+   "total": "42,10 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "APRÈS",
+   "emoji": "😎",
+   "title": "Le caddie malin",
+   "lines": [
+    [
+     "Dahl + gratin maison",
+     "6,40 €"
+    ],
+    [
+     "Sirop 1 L + eau",
+     "2,20 €"
+    ],
+    [
+     "Yaourts nature x16",
+     "2,90 €"
+    ],
+    [
+     "Laitues entières x2",
+     "2,00 €"
+    ],
+    [
+     "Flocons d'avoine 1 kg",
+     "1,40 €"
+    ],
+    [
+     "Maïs pop-corn 500 g",
+     "1,30 €"
+    ]
+   ],
+   "total": "16,20 €"
+  },
+  {
+   "kind": "list",
+   "tag": "Échanges 1 et 2 · −12,60 €",
+   "title": "Les 2 plus gros trous",
+   "items": [
+    "4 plats préparés (14,00 €) → dahl + gratin de pâtes cuisinés le dimanche (6,40 €)",
+    "Sodas (7,20 €) → sirop + eau du robinet (2,20 €)"
+   ]
+  },
+  {
+   "kind": "list",
+   "tag": "Échanges 3 et 4 · −5,80 €",
+   "title": "Le frais, sans l'emballage",
+   "items": [
+    "Yaourts aromatisés (5,60 €) → nature + une cuillère de confiture (2,90 €)",
+    "3 salades en sachet (5,10 €) → 2 laitues entières, lavées une fois (2,00 €)"
+   ]
+  },
+  {
+   "kind": "list",
+   "tag": "Échanges 5 et 6 · −7,50 €",
+   "title": "Petit-déj et apéro",
+   "items": [
+    "Céréales chocolatées (3,90 €) → flocons d'avoine + cacao (1,40 €)",
+    "3 paquets de gâteaux apéro (6,30 €) → pop-corn maison (1,30 €)"
+   ]
+  },
+  {
+   "kind": "big",
+   "value": "1 346 €",
+   "label": "sur une année",
+   "text": "25,90 € × 52 semaines, sur ces 6 lignes seulement. Prix indicatifs, ton ticket sera différent."
+  },
+  {
+   "kind": "list",
+   "tag": "Ce qui n'a PAS changé",
+   "title": "Zéro frustration",
+   "items": [
+    "Toujours un dessert le soir",
+    "L'apéro du vendredi est resté",
+    "Même nombre de repas pour 4",
+    "Juste 1 h de cuisine le dimanche"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Tu commences par lequel ? 👇",
+   "text": "Enregistre ce post avant tes courses et envoie-le à la personne qui remplit le caddie chez toi. Panier Malin scanne ton ticket et te montre tes dépenses inutiles.",
+   "button": "Lien en bio · paniermalin.site"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"theme":"creme","slides":[
+ {"kind":"cover","photo":"chou","title":"Avant tes courses, ouvre ton frigo 2\u00a0minutes","highlight":"ouvre ton frigo","sub":"La checklist qui évite les doublons et la poubelle. Enregistre-la 📌"},
+ {"kind":"text","tag":"Le piège","title":"On rachète ce qu'on a déjà","text":"Crème, yaourts, jambon… le doublon glisse au fond du frigo, puis finit à la poubelle."},
+ {"kind":"list","tag":"Étape 1 · Le frigo","title":"Repère ce qui presse","items":["Ce qui périme d'ici 3 jours","Les restes à finir ce soir","Les fonds de pots et de sauces","Les légumes qui ramollissent"]},
+ {"kind":"list","tag":"Étape 2 · Placards + congélo","title":"Compte tes réserves","items":["Pâtes, riz, conserves : combien ?","Ce qui dort au congélateur","Les épices déjà ouvertes","Huile, café, sel : stock bas ?"]},
+ {"kind":"list","tag":"Étape 3 · Le plan","title":"Écris avant de partir","items":["3 repas avec ce que tu as déjà","Sur la liste : juste ce qui manque","Un budget fixé avant le magasin","Une photo de l'intérieur du frigo"]},
+ {"kind":"text","tag":"L'astuce bonus","title":"La photo du frigo sauve tes courses","text":"Un doute au rayon ? Tu regardes ton téléphone au lieu de racheter « au cas où »."},
+ {"kind":"cta","title":"Tu vérifies quoi en premier ? 👇","text":"Envoie-la à la personne qui fait les courses chez toi. Panier Malin scanne ton frigo et te prépare la liste avec ce qui manque.","button":"Lien en bio · paniermalin.site"}
+]}

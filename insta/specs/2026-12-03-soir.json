@@ -1,0 +1,15 @@
+{
+ "theme": "vert",
+ "slides": [
+  {"kind": "cover", "title": "7 erreurs au drive qui font gonfler ton panier", "highlight": "gonfler ton panier", "sub": "La n°4, presque tout le monde la fait. Enregistre avant ta prochaine commande 📌"},
+  {"kind": "number", "n": "1", "title": "Relancer « ma dernière commande »", "text": "Un clic et tout revient… y compris ce qu'il te reste déjà au frigo et dans les placards."},
+  {"kind": "number", "n": "2", "title": "Commander sans menu de la semaine", "text": "Sans repas prévus, tu remplis « au cas où ». Et le « au cas où » finit souvent à la poubelle."},
+  {"kind": "number", "n": "3", "title": "Ignorer le prix au kilo", "text": "Le petit format a l'air moins cher. Trie par prix au kg ou au litre : le classement change souvent."},
+  {"kind": "number", "n": "4", "title": "Accepter tous les remplacements", "text": "Produit absent ? Le remplaçant peut être plus cher ou plus gros. Choisis « pas de remplacement » sur l'essentiel."},
+  {"kind": "number", "n": "5", "title": "Cliquer sur « suggéré pour toi »", "text": "Ces produits sont mis en avant pour être vendus, pas pour ton budget. Cherche toi-même ce qui est sur ta liste."},
+  {"kind": "number", "n": "6", "title": "Ajouter un truc pour le minimum", "text": "Il manque quelques euros pour valider ? Prends un produit de base que tu utilises vraiment, pas un plaisir en plus."},
+  {"kind": "number", "n": "7", "title": "Valider sans relire le récap", "text": "Un « x2 » au lieu de « x1 », un doublon, un produit oublié dans le panier… 1 minute de relecture suffit."},
+  {"kind": "list", "tag": "Avant de cliquer sur « valider »", "title": "Le réflexe 2 minutes", "items": ["J'ai vérifié frigo et placards", "Chaque article sert un repas prévu", "J'ai comparé les prix au kilo", "Remplacements : seulement l'essentiel", "J'ai relu les quantités"]},
+  {"kind": "cta", "title": "Tu en fais combien sur 7 ?", "text": "Réponds avec un chiffre en commentaire 👇 et envoie ce post à la personne qui passe la commande chez toi.", "button": "Panier Malin · lien en bio"}
+ ]
+}

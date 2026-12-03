@@ -38,7 +38,7 @@ body{{width:1080px;height:1350px;overflow:hidden;font-family:'Poppins',sans-seri
 h1{{font-weight:800;font-size:108px;line-height:1.05;letter-spacing:-2px}}
 h2{{font-weight:800;font-size:84px;line-height:1.07;letter-spacing:-1.5px}}
 p{{font-weight:500;font-size:46px;line-height:1.3;margin-top:40px}}
-.hl{{background:{acc};color:#1E3D2F;padding:0 14px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.hl{{background:linear-gradient(180deg,transparent 19%,{acc} 19%,{acc} 90%,transparent 90%);color:#1E3D2F;padding:0 14px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
 .num{{font-weight:800;font-size:220px;line-height:.9;color:{hot};margin-bottom:10px}}
 .big{{font-weight:800;font-size:250px;line-height:.95;color:{hot};letter-spacing:-6px}}
 .foot{{position:absolute;left:96px;right:96px;bottom:64px;display:flex;justify-content:space-between;font-weight:700;font-size:30px;opacity:.8}}

@@ -1,0 +1,6 @@
+{"theme":"creme","slides":[
+ {"kind":"cover","title":"Une demi-baguette jetée par jour, ça coûte combien ?","highlight":"demi-baguette","sub":"Devine le total sur un an avant de swiper 👀"},
+ {"kind":"big","value":"182 €","label":"par an, direct à la poubelle","text":"½ baguette × 1 € (prix indicatif) × 365 jours = 182,50 €. Plus de 15 € chaque mois."},
+ {"kind":"list","tag":"Le réflexe anti-gaspi","title":"Pain d'hier ? On le sauve","items":["Congèle-le en tranches dès l'achat","Pain perdu au petit-déj","Croûtons dorés pour la soupe","Chapelure mixée pour les gratins"]},
+ {"kind":"cta","title":"Chez toi, ça fait combien ? 👇","text":"Réponds avec un chiffre. Panier Malin t'alerte avant que ça se perde et te propose une recette avec tes restes.","button":"Lien en bio · paniermalin.site"}
+]}

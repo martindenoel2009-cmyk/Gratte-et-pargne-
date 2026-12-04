@@ -1,0 +1,9 @@
+{"theme":"vert","slides":[
+ {"kind":"cover","title":"4 assiettes de riz sauté pour moins de 4 €","highlight":"moins de 4 €","sub":"Prêt en 15 min, sans commander. Enregistre la recette 📌"},
+ {"kind":"text","tag":"Le secret","title":"Prends le riz de la veille","text":"Bien froid, il ne colle pas et dore à la poêle. La meilleure façon de finir un reste."},
+ {"kind":"ticket","day":"LA LISTE","title":"Riz sauté pour 4","lines":[["Riz 300 g","0,45 €"],["4 œufs","1,40 €"],["Petits pois surgelés 300 g","0,72 €"],["Dés de jambon 75 g","0,85 €"],["1 oignon","0,20 €"],["Sauce soja 2 c. à s.","0,15 €"],["Huile 1 c. à s.","0,05 €"]],"total":"3,82 €"},
+ {"kind":"list","tag":"Les étapes","title":"15 min, une seule poêle","items":["Dore l'oignon émincé dans l'huile","Ajoute petits pois et jambon, 4 min","Pousse tout sur le côté","Brouille les œufs battus au centre","Riz + soja, feu vif, 3 min"]},
+ {"kind":"big","value":"0,96 €","label":"l'assiette","text":"Prix indicatifs. Moins cher qu'une boîte à emporter, et tu sais ce qu'il y a dedans."},
+ {"kind":"list","tag":"Vide ton frigo dedans","title":"Ça marche aussi avec","items":["La carotte un peu molle, râpée","Le reste de poulet rôti","Les champignons à finir","Le demi-poivron oublié"]},
+ {"kind":"cta","title":"Tu le fais avec quel reste ? 👇","text":"Envoie-la à la personne qui cuisine chez toi. Panier Malin te propose des recettes selon ton budget et ce qu'il reste au frigo.","button":"Lien en bio · paniermalin.site"}
+]}

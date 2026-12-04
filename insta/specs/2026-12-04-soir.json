@@ -1,0 +1,225 @@
+{
+ "theme": "creme",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "7 dîners pour 2 à moins de 30 €",
+   "highlight": "moins de 30 €",
+   "sub": "Le ticket complet, jour par jour : 29,00 € la semaine. Enregistre-le 📌"
+  },
+  {
+   "kind": "ticket",
+   "day": "LUNDI",
+   "emoji": "🍳",
+   "title": "Omelette pommes de terre-oignons",
+   "lines": [
+    [
+     "Œufs x6",
+     "1,80 €"
+    ],
+    [
+     "Pommes de terre 1 kg",
+     "1,30 €"
+    ],
+    [
+     "Oignons 1 kg",
+     "1,20 €"
+    ]
+   ],
+   "total": "4,30 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "MARDI",
+   "emoji": "🍝",
+   "title": "Bolo de lentilles",
+   "lines": [
+    [
+     "Pâtes 500 g",
+     "0,90 €"
+    ],
+    [
+     "Lentilles vertes 500 g",
+     "1,50 €"
+    ],
+    [
+     "Tomates concassées",
+     "0,90 €"
+    ],
+    [
+     "Carottes 1 kg",
+     "1,10 €"
+    ]
+   ],
+   "total": "4,40 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "MERCREDI",
+   "emoji": "🥕",
+   "title": "Soupe carottes-patates + tartines gratinées",
+   "lines": [
+    [
+     "Carottes (reste mardi)",
+     "0,00 €"
+    ],
+    [
+     "Patates (reste lundi)",
+     "0,00 €"
+    ],
+    [
+     "Baguette",
+     "1,00 €"
+    ],
+    [
+     "Fromage râpé",
+     "1,60 €"
+    ]
+   ],
+   "total": "2,60 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "JEUDI",
+   "emoji": "🍚",
+   "title": "Riz cantonais",
+   "lines": [
+    [
+     "Riz 1 kg",
+     "1,20 €"
+    ],
+    [
+     "Petits pois surgelés",
+     "1,50 €"
+    ],
+    [
+     "Jambon x4 tranches",
+     "2,00 €"
+    ],
+    [
+     "Œufs (reste lundi)",
+     "0,00 €"
+    ]
+   ],
+   "total": "4,70 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "VENDREDI",
+   "emoji": "🍕",
+   "title": "Pizza maison",
+   "lines": [
+    [
+     "Farine + levure",
+     "1,20 €"
+    ],
+    [
+     "Sauce tomate",
+     "0,90 €"
+    ],
+    [
+     "Mozzarella",
+     "1,10 €"
+    ],
+    [
+     "Jambon (reste jeudi)",
+     "0,00 €"
+    ]
+   ],
+   "total": "3,20 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "SAMEDI",
+   "emoji": "🍛",
+   "title": "Poulet curry coco + riz",
+   "lines": [
+    [
+     "Hauts de cuisse 600 g",
+     "4,50 €"
+    ],
+    [
+     "Lait de coco",
+     "1,40 €"
+    ],
+    [
+     "Riz (reste jeudi)",
+     "0,00 €"
+    ],
+    [
+     "Oignon (reste lundi)",
+     "0,00 €"
+    ]
+   ],
+   "total": "5,90 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "DIMANCHE",
+   "emoji": "🧀",
+   "title": "Pâtes crémeuses au thon",
+   "lines": [
+    [
+     "Thon x2 boîtes",
+     "2,80 €"
+    ],
+    [
+     "Crème fraîche",
+     "1,10 €"
+    ],
+    [
+     "Pâtes (reste mardi)",
+     "0,00 €"
+    ],
+    [
+     "Fromage (reste mer.)",
+     "0,00 €"
+    ]
+   ],
+   "total": "3,90 €"
+  },
+  {
+   "kind": "ticket",
+   "day": "RÉCAP",
+   "emoji": "🧾",
+   "title": "La semaine entière",
+   "lines": [
+    [
+     "Lundi",
+     "4,30 €"
+    ],
+    [
+     "Mardi",
+     "4,40 €"
+    ],
+    [
+     "Mercredi",
+     "2,60 €"
+    ],
+    [
+     "Jeudi",
+     "4,70 €"
+    ],
+    [
+     "Vendredi",
+     "3,20 €"
+    ],
+    [
+     "Samedi",
+     "5,90 €"
+    ],
+    [
+     "Dimanche",
+     "3,90 €"
+    ]
+   ],
+   "total": "29,00 €"
+  },
+  {
+   "kind": "cta",
+   "title": "29,00 € pour 14 assiettes",
+   "text": "Soit 2,07 € par personne et par repas (prix indicatifs, hors huile, sel, épices). Panier Malin te fait ce menu selon TON budget, avec la liste de courses prête.",
+   "button": "📌 Enregistre · lien en bio"
+  }
+ ]
+}

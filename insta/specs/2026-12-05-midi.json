@@ -1,0 +1,12 @@
+{
+ "theme": "vert",
+ "slides": [
+  {"kind": "cover", "photo": "cafe-filtre", "title": "Mon café me coûtait 15,60 € par semaine", "highlight": "15,60 €", "sub": "Aujourd'hui : 1,90 €. Même nombre de tasses."},
+  {"kind": "ticket", "day": "AVANT", "emoji": "😬", "title": "Le café « pilote auto »", "lines": [["Capsules x14", "5,60 €"], ["Cafés à emporter x5", "10,00 €"]], "total": "15,60 €"},
+  {"kind": "ticket", "day": "APRÈS", "emoji": "😎", "title": "Le café malin", "lines": [["Café moulu, 14 tasses", "1,40 €"], ["Thermos maison x5", "0,50 €"]], "total": "1,90 €"},
+  {"kind": "list", "tag": "Le calcul, tasse par tasse", "title": "D'où vient l'écart", "items": ["Paquet de 250 g à 3,50 € ≈ 35 tasses de 7 g", "Soit 0,10 € la tasse, contre 0,40 € la capsule", "Le gobelet à 2 € du bureau → un thermos rempli chez soi"]},
+  {"kind": "big", "value": "712 €", "label": "gardés sur une année", "text": "13,70 € de moins chaque semaine × 52. Prix indicatifs : refais le calcul avec ton propre café."},
+  {"kind": "list", "tag": "Sans perdre le plaisir", "title": "3 réflexes qui tiennent", "items": ["Remplis le thermos en même temps que ton petit-déj", "Range le paquet dans une boîte hermétique, à l'abri de la lumière", "Le café à emporter devient le plaisir du vendredi, plus un réflexe"]},
+  {"kind": "cta", "title": "Et toi, ton café te coûte combien ? 👇", "text": "Enregistre ce post et envoie-le au collègue de la machine à café. Panier Malin scanne ton ticket de caisse et te montre les dépenses qui filent sans bruit.", "button": "Lien en bio · paniermalin.site"}
+ ]
+}

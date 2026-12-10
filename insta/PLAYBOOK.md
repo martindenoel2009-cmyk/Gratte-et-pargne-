@@ -1,5 +1,34 @@
 # Playbook — carrousels Instagram Panier Malin
 
+> **10/12/2026 — NOUVEAU FORMAT UNIQUE : « 7 plats de la semaine ».** Demandé par le propriétaire : on arrête tous les anciens formats (listes, tickets, quiz, Reels…). Les 3 publications du jour (matin, midi, soir) sont TOUTES des slideshows « 7 plats de la semaine ». La section ci-dessous prime sur tout le reste du fichier.
+
+## Format « 7 plats de la semaine » (#PanierMalinPlats)
+Pourquoi : sur TikTok, les slideshows de plats qui donnent faim sont ceux qui ont le mieux marché ; les gens les **enregistrent** pour avoir des idées de repas. Le hook vend l'envie de manger, l'appli n'arrive qu'à la fin, comme la réponse.
+
+Structure : 9 slides, kinds de `gen.py` :
+1. `dish_cover` — la photo la plus appétissante des 7 + titre court style TikTok + `sub` « 📌 enregistre pour cette semaine » (ou variante).
+2–8. `dish` × 7 — un plat par slide : `day` LUNDI → DIMANCHE, `name` (nom simple et familier, ≤ 32 caractères), `info` (« 20 min », « 4 pers. », « 1 poêle », « sans four »… — jamais de prix inventé).
+9. `app` — l'appli comme réponse : `title` (« Ce menu, je ne l'ai pas cherché 3 heures 👀 », « Mon menu se fait tout seul chaque dimanche », « Et la liste de courses ? Déjà faite. »…), `text` (une phrase : l'appli fait le menu de la semaine selon ton budget + la liste de courses), `menu` = les 7 [jour, plat, photo] du post. Ne mets `total` que si tu peux le justifier ; sinon le badge affiche « Selon ton budget ».
+
+Thèmes (un thème jamais fait dans journal.json, varier chaque jour) — exemples : dîners réconfortants d'hiver, repas en 20 min, plats que les enfants finissent, plats à 1 poêle, dîners sans four, batch cooking du dimanche, plats « comme au resto » faits maison, recettes avec du poulet, végétarien gourmand, plats à moins de 3 € la part (seulement si vérifiable), plats de Noël/fêtes en décembre, cuisine du monde (curry, tacos, ramen…).
+Créneaux : Matin = thème « rapide / simple », Midi = thème « envie / gourmand », Soir = thème « famille / budget ». Ne jamais reprendre la même combinaison de plats ; un même plat au plus 1 fois tous les 3 jours.
+
+Hooks (slide 1, ≤ 6 mots, gros texte blanc contour noir) : « 7 dîners pour cette semaine », « Quoi manger cette semaine ? », « Ton menu de la semaine 🍝 », « 7 plats qui réchauffent », « Dîners faciles cette semaine », « 7 repas que mes enfants finissent ». Pas de point d'interrogation partout : varier.
+
+Photos (le plus important) :
+- Elles doivent donner FAIM : plat fini, lumière chaude, gros plan, fromage qui file, sauce brillante. Pas de crudités tristes, pas d'emballages, pas de photo floue ni sombre.
+- Source : API Pexels (licence libre, usage commercial OK). `curl -s -H "Authorization: $PEXELS_KEY" "https://api.pexels.com/v1/search?query=<plat en anglais>&orientation=portrait&per_page=15"`, puis télécharge `src.large2x` dans `photos/pexels/<id>.jpg` et passe ce chemin absolu à `gen.py` (champ `photo`). Garde l'id Pexels et le photographe dans le journal.
+- **Regarde chaque photo** (outil Read) avant de l'utiliser : elle doit montrer exactement le plat nommé et être appétissante. Si aucune ne convient, change de plat, jamais de photo approximative.
+- Pas de personne sur les photos (ou seulement des mains), pas de logo ni de marque visible.
+- Si l'API Pexels ne répond pas : NE PUBLIE RIEN, préviens le propriétaire.
+
+Légende : 1re ligne = hook + emoji ; « Lequel tu fais en premier ? 1 à 7 👇 » ; « 📌 Enregistre pour tes courses de la semaine » ; « Mon menu (et la liste de courses) sort tout seul de Panier Malin, selon mon budget → lien en bio » ; 5 à 7 hashtags FR (#ideerepas #menudelasemaine #recettefacile #dinerrapide #batchcooking…) + **#PanierMalinPlats** obligatoire.
+Journal : `format` = « 7 plats de la semaine », `nb_slides` 9, `sujet` = le thème, + `plats` (liste des 7).
+
+---
+
+# Ancien playbook (formats arrêtés le 10/12, garder pour les outils et les règles générales)
+
 Compte : **@paniermalin.site** (Windsor.ai, connecteur `instagram`, compte `17841475721448562`).
 Appli : Panier Malin (paniermalin.site) — recettes selon ton budget, liste de courses prête, scan du frigo + alertes péremption, scan du ticket de caisse qui montre les dépenses inutiles.
 Angle : mélanger **économies** (budget, anti-gaspi) et **facilité** (plus besoin de réfléchir à quoi manger). Cible : foyers, surtout 30 ans et +.
@@ -14,7 +43,7 @@ Indicateur principal : **enregistrements + partages par post**, puis portée et 
 - Varier les mots d'une slide à l'autre (ne pas répéter le même mot partout).
 - Pas de faux chiffres : jamais de statistique inventée. Les prix sont « indicatifs » et les calculs vérifiés (additionner en Python avant de rendre).
 - Ne jamais mentionner « Gratte et épargne ». Le compte s'appelle Panier Malin.
-- Photos : uniquement celles du dossier `photos/` (libres de droits, CC0). Le nom du fichier décrit la photo. Ne jamais utiliser une photo trouvée ailleurs sur internet.
+- Photos : celles du dossier `photos/` (CC0) ou de l'API Pexels (voir format 7 plats). Jamais d'autre source.
 - Pas de personnages ou marques protégés, pas de logos de supermarchés.
 - Légende : 1re ligne = hook, une question pour faire commenter, « 📌 Enregistre… », une phrase sur Panier Malin + « lien en bio », 5 à 8 hashtags FR, et **toujours** le hashtag de format ci-dessous (c'est lui qui permet au tableau de bord de comparer les formats).
 

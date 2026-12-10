@@ -1,0 +1,6 @@
+{"theme":"creme","alternate":false,"slides":[
+{"kind":"dish_cover","photo":"burger-frites","title":"7 dîners pour cette semaine","sub":"📌 enregistre pour plus tard"},
+{"kind":"dish","photo":"pancakes","day":"LUNDI","name":"Gratin de pâtes au jambon","info":"25 min · 4 pers."},
+{"kind":"dish","photo":"burger-frites","day":"MARDI","name":"Burgers maison & frites au four","info":"30 min"},
+{"kind":"app","title":"Ce menu, je ne l'ai pas cherché 3 heures 👀","text":"L'appli me le fait chaque semaine selon mon budget","total":"≈ 52 € la semaine","people":"4 pers.","menu":[["LUNDI","Gratin de pâtes au jambon","pancakes"],["MARDI","Burgers maison","burger-frites"],["MERCREDI","Curry de poulet coco","dessert-fruits"],["JEUDI","Soupe de petits pois","petits-pois"],["VENDREDI","Pizza maison","burger-frites"],["SAMEDI","Chili con carne","chou"],["DIMANCHE","Poulet rôti","pancakes"]]}
+]}

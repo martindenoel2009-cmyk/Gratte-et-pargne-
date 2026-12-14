@@ -4,3 +4,4 @@ date,pin_id,board_id,template,angle,title,type,parent_pin_id,image_file,utm_camp
 2026-12-14,1064468061982420989,1064468130616429973,antigaspi,"frigo presque vide, recettes avec les restes",Frigo presque vide ? 5 recettes avec les restes,initial,,pin3-anti-gaspi.png,restes,
 2026-12-14,1064468061982420990,1064468130616429974,batch,batch cooking N repas en 1 h pour X €,Batch cooking pas cher : 5 repas en 1 h pour 20 €,initial,,pin4-batch-cooking.png,batch_cooking,
 2026-12-14 08:52,1064468061982429986,1064468130616429972,menu,menu de fête petit budget (Noël) pour N personnes,Menu de Noël pas cher : 6 pers. pour 25 €,test,,2026-12-14-menu-noel-25e.png,noel_menu_25e,funnel
+2026-12-14 12:58,1064468061982433910,1064468130616429971,recette,recette budget au prix par personne,"Curry de pois chiches pas cher (1,10 €/pers)",replique,1064468061982420986,2026-12-14-curry-pois-chiches.png,curry_pois_chiches,lp

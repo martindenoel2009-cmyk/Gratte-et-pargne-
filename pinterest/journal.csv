@@ -1,0 +1,5 @@
+date,pin_id,board_id,template,angle,title,type,parent_pin_id,image_file,utm_campaign
+2026-12-14,1064468061982420986,1064468130616429971,recette,recette budget au prix par personne,"Gratin de pâtes au jambon pas cher (1,80 €/pers)",initial,,pin1-gratin.png,gratin
+2026-12-14,1064468061982420988,1064468130616429972,menu,7 dîners pour un budget semaine,Menu de la semaine pas cher : 7 dîners pour 45 €,initial,,pin2-menu-semaine.png,menu_semaine
+2026-12-14,1064468061982420989,1064468130616429973,antigaspi,"frigo presque vide, recettes avec les restes",Frigo presque vide ? 5 recettes avec les restes,initial,,pin3-anti-gaspi.png,restes
+2026-12-14,1064468061982420990,1064468130616429974,batch,batch cooking N repas en 1 h pour X €,Batch cooking pas cher : 5 repas en 1 h pour 20 €,initial,,pin4-batch-cooking.png,batch_cooking
